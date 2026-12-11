@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+mlflow.db
+mlruns/
+models/model.joblib
+models/metrics.json

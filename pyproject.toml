@@ -1,0 +1,15 @@
+[tool.ruff]
+line-length = 120
+extend-exclude = ["notebooks"]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E702", "E701", "B905"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/stage*.py" = ["E501"]
