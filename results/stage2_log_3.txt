@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/claude/rk2/src/stage2_generative.py", line 294, in <module>
+    main()
+  File "/home/claude/rk2/src/stage2_generative.py", line 277, in main
+    if len(sys.argv) > 1:
+           ^^^
+NameError: name 'sys' is not defined. Did you forget to import 'sys'?

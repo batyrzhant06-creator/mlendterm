@@ -1,0 +1,132 @@
+{
+  "seed0": {
+    "stable (held-out sample)": {
+      "n_alerts": 0,
+      "max_psi": 0.1557679334563688,
+      "alerted": [],
+      "auc": 0.9252204585537919
+    },
+    "covariate drift (older, higher BP)": {
+      "n_alerts": 3,
+      "max_psi": 2.6654291327780237,
+      "alerted": [
+        "age",
+        "trestbps",
+        "thalach"
+      ],
+      "auc": 0.9108535347337654
+    },
+    "concept drift (label rule changes)": {
+      "n_alerts": 0,
+      "max_psi": 0.1557679334563688,
+      "alerted": [],
+      "auc": 0.7770141275295914
+    }
+  },
+  "seed1": {
+    "stable (held-out sample)": {
+      "n_alerts": 0,
+      "max_psi": 0.17425732104692063,
+      "alerted": [],
+      "auc": 0.9059319059319059
+    },
+    "covariate drift (older, higher BP)": {
+      "n_alerts": 3,
+      "max_psi": 2.3838825933107923,
+      "alerted": [
+        "age",
+        "trestbps",
+        "thalach"
+      ],
+      "auc": 0.8813239772866721
+    },
+    "concept drift (label rule changes)": {
+      "n_alerts": 0,
+      "max_psi": 0.17425732104692063,
+      "alerted": [],
+      "auc": 0.7287795992714026
+    }
+  },
+  "seed2": {
+    "stable (held-out sample)": {
+      "n_alerts": 0,
+      "max_psi": 0.18970294770405405,
+      "alerted": [],
+      "auc": 0.9036762106751502
+    },
+    "covariate drift (older, higher BP)": {
+      "n_alerts": 3,
+      "max_psi": 2.6057759078058753,
+      "alerted": [
+        "age",
+        "trestbps",
+        "thalach"
+      ],
+      "auc": 0.888399804366191
+    },
+    "concept drift (label rule changes)": {
+      "n_alerts": 0,
+      "max_psi": 0.18970294770405405,
+      "alerted": [],
+      "auc": 0.7360415864458991
+    }
+  },
+  "seed3": {
+    "stable (held-out sample)": {
+      "n_alerts": 1,
+      "max_psi": 0.21418338501879416,
+      "alerted": [
+        "trestbps"
+      ],
+      "auc": 0.9224289224289225
+    },
+    "covariate drift (older, higher BP)": {
+      "n_alerts": 3,
+      "max_psi": 2.3728989875038833,
+      "alerted": [
+        "age",
+        "trestbps",
+        "thalach"
+      ],
+      "auc": 0.8909628722970215
+    },
+    "concept drift (label rule changes)": {
+      "n_alerts": 1,
+      "max_psi": 0.21418338501879416,
+      "alerted": [
+        "trestbps"
+      ],
+      "auc": 0.758495609011073
+    }
+  },
+  "seed4": {
+    "stable (held-out sample)": {
+      "n_alerts": 1,
+      "max_psi": 0.26175979923209286,
+      "alerted": [
+        "age"
+      ],
+      "auc": 0.9026580459770115
+    },
+    "covariate drift (older, higher BP)": {
+      "n_alerts": 5,
+      "max_psi": 3.4953708034441346,
+      "alerted": [
+        "age",
+        "trestbps",
+        "chol",
+        "thalach",
+        "oldpeak"
+      ],
+      "auc": 0.8780604522792024
+    },
+    "concept drift (label rule changes)": {
+      "n_alerts": 1,
+      "max_psi": 0.26175979923209286,
+      "alerted": [
+        "age"
+      ],
+      "auc": 0.7643605870020964
+    }
+  }
+}
